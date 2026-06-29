@@ -1,0 +1,64 @@
+{
+    "product": [
+        {
+            "id": "1",
+            "title": "PlayStation 5",
+            "price": 500,
+            "description": "نسل جدید کنسول‌های سونی با سخت‌افزار قدرتمند، پشتیبانی از بازی‌های 4K، کنترلر DualSense و تجربه‌ای فوق‌العاده برای گیمرها.",
+            "category": "gaming console",
+            "image": "https://variety.com/wp-content/uploads/2024/09/Sony-PlayStation-Pro-5.png?w=1000&h=667&crop=1",
+            "rating": {
+                "rate": 4.8,
+                "count": 1200
+            }
+        },
+        {
+            "id": "2",
+            "title": "PlayStation 4",
+            "price": 250,
+            "description": "یکی از محبوب‌ترین کنسول‌های بازی با پشتیبانی از هزاران عنوان، کیفیت Full HD و قابلیت بازی آنلاین با دوستان.",
+            "category": "gaming console",
+            "image": "https://assets-prd.ignimgs.com/2022/05/26/ps4-1653562798854.jpeg?width=1280",
+            "rating": {
+                "rate": 4.5,
+                "count": 2000
+            }
+        },
+        {
+            "id": "3",
+            "title": "PlayStation 3",
+            "price": 150,
+            "description": "کنسول نسل هفتمی سونی با طراحی زیبا، پشتیبانی از بلوری، بازی‌های کلاسیک و تجربه‌ای نوستالژیک.",
+            "category": "gaming console",
+            "image": "https://m.media-amazon.com/images/I/61TD-tMtxxL.jpg",
+            "rating": {
+                "rate": 4.3,
+                "count": 1800
+            }
+        },
+        {
+            "id": "4",
+            "title": "PlayStation 2",
+            "price": 80,
+            "description": "پرفروش‌ترین کنسول تاریخ با پشتیبانی از هزاران بازی کلاسیک، طراحی جمع‌وجور و قابلیت اجرای DVD.",
+            "category": "gaming console",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/PS2-Versions.jpg/800px-PS2-Versions.jpg",
+            "rating": {
+                "rate": 4.0,
+                "count": 3000
+            }
+        },
+        {
+            "id": "5",
+            "title": "PlayStation 1",
+            "price": 50,
+            "description": "اولین کنسول پلی‌استیشن که دنیای بازی را تغییر داد، با بازی‌های کلاسیک و خاطره‌انگیز از دوران طلایی گیمینگ.",
+            "category": "gaming console",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/PSX-Console-wController.jpg/800px-PSX-Console-wController.jpg",
+            "rating": {
+                "rate": 4.6,
+                "count": 2500
+            }
+        }
+    ]
+}
